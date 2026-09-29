@@ -5,21 +5,21 @@
 class Skmp < Formula
   desc "Skill marketplace for AI agent skills"
   homepage "https://github.com/Nitesh000/skmp"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.1/skmp-darwin-amd64"
-      sha256 "d210ea6d3c5b28f71d21bd7d0e1a07d1884f77b11bc00083f91b1df73cfceb06"
+      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.2/skmp-darwin-amd64"
+      sha256 "5df4f2c4ca2cfc5aaa7a41f59ee9475f84e4f67184de069514c09215d2983044"
 
       define_method(:install) do
         bin.install "skmp-darwin-amd64" => "skmp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.1/skmp-darwin-arm64"
-      sha256 "56d1b1ecb7fe0cac1cc1eabfa01e0699654e982cffc05847999426e6541b66c0"
+      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.2/skmp-darwin-arm64"
+      sha256 "3eda98a6484a53e42a959c96a2a66941b0588ba0b09e59235830b84e67f01e61"
 
       define_method(:install) do
         bin.install "skmp-darwin-arm64" => "skmp"
@@ -29,15 +29,15 @@ class Skmp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.1/skmp-linux-amd64"
-      sha256 "b3cd405d6ffe2431095550289ae2ea78c7845577ec6e323287b2ddfc89c498be"
+      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.2/skmp-linux-amd64"
+      sha256 "6d5083fb21839f2944f6607a580b528ccda37c3101b7589c77a7852e55ad0d7a"
       define_method(:install) do
         bin.install "skmp-linux-amd64" => "skmp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.1/skmp-linux-arm64"
-      sha256 "9cf07ef597176aa5045473a831df3ca02bd8778d77391f1b617b507413f177fd"
+      url "https://github.com/Nitesh000/skmp/releases/download/v0.2.2/skmp-linux-arm64"
+      sha256 "d37bd901393fd51e7ddd22e9a36f442a76e01cac94b4fa284e8da9a870516bda"
       define_method(:install) do
         bin.install "skmp-linux-arm64" => "skmp"
       end
