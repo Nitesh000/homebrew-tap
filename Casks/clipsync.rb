@@ -11,7 +11,7 @@
 # named differently.
 cask "clipsync" do
   version "0.1.0"
-  sha256 "edd4f6ee23054a75d37c45ae5648aeec5ec74656d1caccb5d60f943a3d1cd900"
+  sha256 "f453706a6c8dba6ec06bd235781dc6209ed857cfd21e5be0cbf74f2a2c096ae2"
 
   url "https://github.com/Nitesh000/clipSync/releases/download/v#{version}/ClipSync_#{version}_universal.dmg",
       verified: "github.com/Nitesh000/clipSync/"
