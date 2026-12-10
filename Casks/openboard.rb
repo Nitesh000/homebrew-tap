@@ -6,8 +6,8 @@
 #
 #   brew install --cask nitesh000/tap/openboard
 cask "openboard" do
-  version "0.2.0"
-  sha256 "62bbcad42dd2e5aa2a8e85a70fc529feddc69628f09f2abdcf08aa128e8c83da"
+  version "0.3.0"
+  sha256 "530ce341ae57a63528110b6ad9a9c08aed3d9b56dbba6aa3481458e04c7b02cd"
 
   url "https://github.com/Nitesh000/openboard/releases/download/v#{version}/OpenBoard-#{version}.dmg",
       verified: "github.com/Nitesh000/openboard/"
